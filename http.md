@@ -4,6 +4,8 @@ A Javascript interface for FYERS API \{http\}.<br>
 📜 [Files](https://unpkg.com/@extra-fyers/http/),
 📰 [Docs](https://nodef.github.io/extra-fyers/modules/http.html).
 
+[FYERS] is one of the cheapest online stock brokers in India, that offers
+trading in the equity (NSE, BSE), currency (NSE), and commodity segments (MCX).
 The objective of this package is to provide a cleaner interface to FYERS API.
 This `http` namespace provides the same interface as FYERS HTTP API.
 

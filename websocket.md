@@ -4,6 +4,8 @@ A Javascript interface for FYERS API \{websocket\}.<br>
 📜 [Files](https://unpkg.com/@extra-fyers/websocket/),
 📰 [Docs](https://nodef.github.io/extra-fyers/modules/websocket.html).
 
+[FYERS] is one of the cheapest online stock brokers in India, that offers
+trading in the equity (NSE, BSE), currency (NSE), and commodity segments (MCX).
 The objective of this package is to provide a cleaner interface to FYERS API.
 This `websocket` namespace provides the same interface as FYERS WebSocket API,
 along with parsing of binary market data. This allows you to recieve *instant*
